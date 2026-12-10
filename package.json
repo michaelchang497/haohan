@@ -7,8 +7,9 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "mock": "node scripts/generate-mock-data.mjs && node scripts/generate-order-data.mjs",
-    "mock:order": "node scripts/generate-order-data.mjs"
+    "mock": "node scripts/generate-mock-data.mjs && node scripts/generate-order-data.mjs && node scripts/generate-qa-data.mjs",
+    "mock:order": "node scripts/generate-order-data.mjs",
+    "mock:qa": "node scripts/generate-qa-data.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",

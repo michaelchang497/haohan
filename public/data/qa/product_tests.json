@@ -1,0 +1,68 @@
+[
+  {
+    "product_id": "FG03",
+    "test": "微生物",
+    "report_date": "2026-06-12",
+    "expiry": "2027-06-12"
+  },
+  {
+    "product_id": "FG03",
+    "test": "營養標示",
+    "report_date": "2025-08-20",
+    "expiry": "2026-08-20"
+  },
+  {
+    "product_id": "FG01",
+    "test": "微生物",
+    "report_date": "2026-03-02",
+    "expiry": "2027-03-02"
+  },
+  {
+    "product_id": "FG01",
+    "test": "營養標示",
+    "report_date": "2026-03-02",
+    "expiry": "2027-03-02"
+  },
+  {
+    "product_id": "FG02",
+    "test": "微生物",
+    "report_date": "2026-03-02",
+    "expiry": "2027-03-02"
+  },
+  {
+    "product_id": "FG06",
+    "test": "微生物",
+    "report_date": "2026-05-15",
+    "expiry": "2027-05-15"
+  },
+  {
+    "product_id": "FG09",
+    "test": "微生物",
+    "report_date": "2026-09-01",
+    "expiry": "2027-09-01"
+  },
+  {
+    "product_id": "FG09",
+    "test": "營養標示",
+    "report_date": "2026-09-01",
+    "expiry": "2027-09-01"
+  },
+  {
+    "product_id": "FG12",
+    "test": "微生物",
+    "report_date": "2025-10-30",
+    "expiry": "2026-10-30"
+  },
+  {
+    "product_id": "FG14",
+    "test": "微生物",
+    "report_date": "2026-07-07",
+    "expiry": "2027-07-07"
+  },
+  {
+    "product_id": "FG14",
+    "test": "營養標示",
+    "report_date": "2026-07-07",
+    "expiry": "2027-07-07"
+  }
+]

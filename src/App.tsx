@@ -1,6 +1,14 @@
 import { logout } from './components/Login';
 import { useEffect } from 'react';
-import { AppProvider, PAGE_GROUPS, PAGES, ROLES, useApp } from './context/AppContext';
+import { AppProvider, PAGE_GROUPS, PAGES, QA_PAGES, ROLES, useApp } from './context/AppContext';
+import { QA_ROLES, QaProvider, useQa } from './qa/QaContext';
+import QaOverview from './qa/pages/QaOverview';
+import QaMaterials from './qa/pages/QaMaterials';
+import QaMaterial from './qa/pages/QaMaterial';
+import QaSuppliers from './qa/pages/QaSuppliers';
+import QaCustomers from './qa/pages/QaCustomers';
+import QaImport from './qa/pages/QaImport';
+import QaAssistant from './qa/pages/QaAssistant';
 import { PERIOD_OPTIONS } from './lib/period';
 import Overview from './pages/Overview';
 import Customers from './pages/Customers';
@@ -11,15 +19,65 @@ import ProfitChat from './pages/ProfitChat';
 import Capacity from './pages/Capacity';
 import RoleFocus from './components/RoleFocus';
 
+function WsSwitch() {
+  const { route, navigate, roleId } = useApp();
+  const home = ROLES.find((r) => r.id === roleId)!.home;
+  return (
+    <div className="ws-switch" role="tablist" aria-label="工作區">
+      <button role="tab" aria-selected={route.ws === 'qa'} className={route.ws === 'qa' ? 'on' : ''} onClick={() => navigate('#/qa/overview')}>品保資料</button>
+      <button role="tab" aria-selected={route.ws === 'biz'} className={route.ws === 'biz' ? 'on' : ''} onClick={() => navigate(`#/${home}`)}>經營決策</button>
+    </div>
+  );
+}
+
+function QaSidebar() {
+  const { route, navigate } = useApp();
+  const { role, setRole, issues, proposals } = useQa();
+  const urgent = new Set(issues.filter((i) => i.type === 'expired_active').map((i) => i.mat_id)).size;
+  const awaiting = proposals.filter((p) => p.state === 'awaiting').length;
+  const active = route.page === 'qa-material' ? 'qa-materials' : route.page;
+  return (
+    <aside className="side">
+      <div className="brand">
+        <div className="brand-mark">示</div>
+        <div><b>示範食品</b><span>品保資料平台 · Prototype</span></div>
+      </div>
+      <WsSwitch />
+      <nav>
+        <div className="nav-group">
+          {QA_PAGES.filter((p) => !p.hidden).map((p) => (
+            <a key={p.id} href={`#/qa/${p.id.slice(3)}`} className={active === p.id ? 'active' : ''}
+              onClick={(e) => { e.preventDefault(); navigate(`#/qa/${p.id.slice(3)}`); }}>
+              <span className="nav-name">{p.name}</span>
+              <span className="nav-desc">{p.desc}</span>
+              {p.id === 'qa-overview' && urgent > 0 && <span className="nav-badge" title="證照已過期仍在使用的原料">{urgent}</span>}
+              {p.id === 'qa-assistant' && awaiting > 0 && <span className="nav-badge nav-badge-amber" title="待主管簽核">{awaiting}</span>}
+            </a>
+          ))}
+        </div>
+      </nav>
+      <div className="role">
+        <label htmlFor="qa-role">檢視角色（demo）</label>
+        <select id="qa-role" value={role.id} onChange={(e) => setRole(e.target.value)}>
+          {QA_ROLES.map((r) => <option key={r.id} value={r.id}>{r.name}</option>)}
+        </select>
+      </div>
+      <button className="logout" onClick={logout}>登出</button>
+    </aside>
+  );
+}
+
 function Sidebar() {
   const { route, navigate, roleId, setRoleId, alerts } = useApp();
   const role = ROLES.find((r) => r.id === roleId)!;
+  if (route.ws === 'qa') return <QaSidebar />;
   return (
     <aside className="side">
       <div className="brand">
         <div className="brand-mark">示</div>
         <div><b>示範食品</b><span>經營決策平台 · Prototype</span></div>
       </div>
+      <WsSwitch />
       <nav>
         {PAGE_GROUPS.map((g) => (
           <div key={g.id} className="nav-group">
@@ -46,9 +104,26 @@ function Sidebar() {
   );
 }
 
+function QaFilterBar() {
+  const { route } = useApp();
+  const { data } = useQa();
+  const m = data.meta;
+  const p = QA_PAGES.find((x) => x.id === route.page)!;
+  return (
+    <div className="filters">
+      <span className="filters-title">品保資料平台</span>
+      <span className="range">{p.id === 'qa-material' ? '原料詳情' : p.name}</span>
+      <div className="status" title={m.source}>
+        以平台資料為準（{m.imported_at.slice(5).replace('-', '/')} 自 NAS 移轉）・ 效期以 {m.as_of.replace(/-/g, '/')} 計算
+      </div>
+    </div>
+  );
+}
+
 function FilterBar() {
   const { model, filters, setFilters, periodKey, setPeriodKey, period, route, order } = useApp();
   const meta = model.raw.meta;
+  if (route.ws === 'qa') return <QaFilterBar />;
   if (route.page === 'analysis') {
     return (
       <div className="filters">
@@ -102,9 +177,16 @@ function FilterBar() {
 function Page() {
   const { route, roleId } = useApp();
   useEffect(() => { window.scrollTo(0, 0); }, [route.page]);
-  const isHome = ROLES.find((r) => r.id === roleId)?.home === route.page;
+  const isHome = route.ws === 'biz' && ROLES.find((r) => r.id === roleId)?.home === route.page;
   const body = (() => {
     switch (route.page) {
+      case 'qa-overview': return <QaOverview />;
+      case 'qa-materials': return <QaMaterials />;
+      case 'qa-material': return <QaMaterial />;
+      case 'qa-suppliers': return <QaSuppliers />;
+      case 'qa-customers': return <QaCustomers />;
+      case 'qa-import': return <QaImport />;
+      case 'qa-assistant': return <QaAssistant />;
       case 'customers': return <Customers />;
       case 'products': return <Products />;
       case 'materials': return <Materials />;
@@ -120,14 +202,16 @@ function Page() {
 export default function App() {
   return (
     <AppProvider>
-      <div className="shell">
-        <Sidebar />
-        <main>
-          <FilterBar />
-          <div className="page"><Page /></div>
-          <footer>模擬資料：客戶、廠商、人名與金額均為虛構，僅供 prototype 展示</footer>
-        </main>
-      </div>
+      <QaProvider>
+        <div className="shell">
+          <Sidebar />
+          <main>
+            <FilterBar />
+            <div className="page"><Page /></div>
+            <footer>模擬資料：客戶、廠商、人名、字號與金額均為虛構，僅供 prototype 展示</footer>
+          </main>
+        </div>
+      </QaProvider>
     </AppProvider>
   );
 }

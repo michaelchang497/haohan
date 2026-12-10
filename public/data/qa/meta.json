@@ -1,0 +1,13 @@
+{
+  "source": "模擬資料：品保「原料資料總表」匯入後的標準格式＋NAS 品保資料夾清單（資料夾結構為推測）",
+  "as_of": "2026-12-10",
+  "imported_at": "2026-12-08",
+  "import_file": "原料資料總表-20240101.xlsx",
+  "generated_at": "2026-12-10T07:06:20.535Z",
+  "row_counts": {
+    "materials": 60,
+    "suppliers": 12,
+    "products": 7,
+    "docs": 205
+  }
+}

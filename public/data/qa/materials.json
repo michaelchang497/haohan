@@ -1,0 +1,3166 @@
+[
+  {
+    "mat_id": "1101000003",
+    "category_code": "01",
+    "category": "01粉類",
+    "status": "執行",
+    "name": "糯米粉",
+    "brand": "水磨",
+    "spec": "25kg/袋",
+    "label_name": "糯米粉",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-03-31"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2024-03-12",
+    "supplier_id": "S01",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 360,
+      "protein": 6.5,
+      "fat": 1,
+      "sat": 0.3,
+      "trans": 0,
+      "carb": 80,
+      "sugar": 0.5,
+      "sodium": 2
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-04-10",
+        "expiry": "2027-04-10",
+        "lab": "全國公證（模擬）"
+      },
+      {
+        "test": "農藥殘留",
+        "report_date": "2026-04-10",
+        "expiry": "2027-04-10",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "RM01",
+    "packaging": null
+  },
+  {
+    "mat_id": "1101000004",
+    "category_code": "01",
+    "category": "01粉類",
+    "status": "執行",
+    "name": "在來米粉",
+    "brand": "",
+    "spec": "25kg/袋",
+    "label_name": "在來米粉",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-03-31"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2023-06-20",
+    "supplier_id": "S01",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 360,
+      "protein": 6.5,
+      "fat": 0.8,
+      "sat": 0.2,
+      "trans": 0,
+      "carb": 80,
+      "sugar": 0.3,
+      "sodium": 2
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2025-11-02",
+        "expiry": "2026-11-02",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1101000007",
+    "category_code": "01",
+    "category": "01粉類",
+    "status": "執行",
+    "name": "玉米澱粉",
+    "brand": "",
+    "spec": "25kg/袋",
+    "label_name": "玉米澱粉",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2026-12-31"
+    },
+    "allergens": [],
+    "gmo": "非基因改造（附證明）",
+    "origin": "美國",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2025-02-18",
+    "supplier_id": "S01",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 360,
+      "protein": 0.3,
+      "fat": 0.1,
+      "sat": 0,
+      "trans": 0,
+      "carb": 88,
+      "sugar": 0,
+      "sodium": 5
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-02-20",
+        "expiry": "2027-02-20",
+        "lab": "全國公證（模擬）"
+      },
+      {
+        "test": "真菌毒素",
+        "report_date": "2026-02-20",
+        "expiry": "2027-02-20",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "RM04",
+    "packaging": null
+  },
+  {
+    "mat_id": "1101000008",
+    "category_code": "01",
+    "category": "01粉類",
+    "status": "執行",
+    "name": "樹薯澱粉",
+    "brand": "",
+    "spec": "25kg/袋",
+    "label_name": "樹薯澱粉",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-03-31"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "泰國",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2020-05-27",
+    "supplier_id": "S01",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 355,
+      "protein": 0.2,
+      "fat": 0.1,
+      "sat": 0,
+      "trans": 0,
+      "carb": 88,
+      "sugar": 0,
+      "sodium": 3
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2024-09-15",
+        "expiry": "2025-09-15",
+        "lab": "SGS（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1101000011",
+    "category_code": "01",
+    "category": "01粉類",
+    "status": "執行",
+    "name": "低筋麵粉",
+    "brand": "",
+    "spec": "22kg/袋",
+    "label_name": "小麥麵粉",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-03-31"
+    },
+    "allergens": [
+      "麩質"
+    ],
+    "gmo": "不適用",
+    "origin": "台灣（美國小麥）",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2024-08-01",
+    "supplier_id": "S01",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 360,
+      "protein": 8,
+      "fat": 1.2,
+      "sat": 0.2,
+      "trans": 0,
+      "carb": 77,
+      "sugar": 0.5,
+      "sodium": 2
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-03-05",
+        "expiry": "2027-03-05",
+        "lab": "全國公證（模擬）"
+      },
+      {
+        "test": "真菌毒素",
+        "report_date": "2026-03-05",
+        "expiry": "2027-03-05",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1101000012",
+    "category_code": "01",
+    "category": "01粉類",
+    "status": "執行",
+    "name": "蓬萊米",
+    "brand": "",
+    "spec": "30kg/袋",
+    "label_name": "白米",
+    "sub_ingredients": [],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2022-10-03",
+    "supplier_id": "S01",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 350,
+      "protein": 7,
+      "fat": 1,
+      "sat": 0.3,
+      "trans": 0,
+      "carb": 78,
+      "sugar": 0.3,
+      "sodium": 2
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-01-08",
+        "expiry": "2027-01-08",
+        "lab": "全國公證（模擬）"
+      },
+      {
+        "test": "農藥殘留",
+        "report_date": "2026-01-08",
+        "expiry": "2027-01-08",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "RM16",
+    "packaging": null
+  },
+  {
+    "mat_id": "1102000001",
+    "category_code": "02",
+    "category": "02糖類",
+    "status": "執行",
+    "name": "白砂糖",
+    "brand": "一級",
+    "spec": "50kg/袋",
+    "label_name": "砂糖",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2026-12-31"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "泰國",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2024-05-06",
+    "supplier_id": "S02",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "FSSC22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 400,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 100,
+      "sugar": 100,
+      "sodium": 0
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-05-12",
+        "expiry": "2027-05-12",
+        "lab": "全國公證（模擬）"
+      },
+      {
+        "test": "塑化劑",
+        "report_date": "2026-05-12",
+        "expiry": "2027-05-12",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "RM02",
+    "packaging": null
+  },
+  {
+    "mat_id": "1102000002",
+    "category_code": "02",
+    "category": "02糖類",
+    "status": "執行",
+    "name": "二號砂糖",
+    "brand": "",
+    "spec": "50kg/袋",
+    "label_name": "二砂",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2026-12-31"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2024-05-06",
+    "supplier_id": "S02",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "FSSC22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 395,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 99,
+      "sugar": 98,
+      "sodium": 10
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-05-12",
+        "expiry": "2027-05-12",
+        "lab": "全國公證（模擬）"
+      },
+      {
+        "test": "塑化劑",
+        "report_date": "2026-05-12",
+        "expiry": "2027-05-12",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1102000004",
+    "category_code": "02",
+    "category": "02糖類",
+    "status": "執行",
+    "name": "黑糖",
+    "brand": "沖繩風味",
+    "spec": "30kg/箱",
+    "label_name": "黑糖",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2026-12-31"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "PE 袋",
+    "spec_sheet_date": "2021-09-14",
+    "supplier_id": "S02",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "FSSC22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 380,
+      "protein": 0.5,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 95,
+      "sugar": 90,
+      "sodium": 40
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2024-10-01",
+        "expiry": "2025-10-01",
+        "lab": "SGS（模擬）"
+      },
+      {
+        "test": "塑化劑",
+        "report_date": "2024-10-01",
+        "expiry": "2025-10-01",
+        "lab": "SGS（模擬）"
+      }
+    ],
+    "item_ref": "RM14",
+    "packaging": null
+  },
+  {
+    "mat_id": "1102000005",
+    "category_code": "02",
+    "category": "02糖類",
+    "status": "執行",
+    "name": "麥芽糖",
+    "brand": "75°Bx",
+    "spec": "300kg/桶",
+    "label_name": "麥芽糖",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2026-12-31"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "塑膠桶",
+    "spec_sheet_date": "2023-11-30",
+    "supplier_id": "S02",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "FSSC22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 320,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 80,
+      "sugar": 40,
+      "sodium": 10
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-06-18",
+        "expiry": "2027-06-18",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "RM03",
+    "packaging": null
+  },
+  {
+    "mat_id": "1102000007",
+    "category_code": "02",
+    "category": "02糖類",
+    "status": "執行",
+    "name": "海藻糖",
+    "brand": "",
+    "spec": "20kg/袋",
+    "label_name": "海藻糖",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2026-12-31"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "日本（岡山縣）",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2025-04-22",
+    "supplier_id": "S02",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "FSSC22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 360,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 90,
+      "sugar": 90,
+      "sodium": 0
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-04-30",
+        "expiry": "2027-04-30",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1102000008",
+    "category_code": "02",
+    "category": "02糖類",
+    "status": "停用",
+    "name": "果糖",
+    "brand": "高果糖糖漿 F55",
+    "spec": "300kg/桶",
+    "label_name": "果糖",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "未提供",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "塑膠桶",
+    "spec_sheet_date": "2019-01-11",
+    "supplier_id": "S02",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "FSSC22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 280,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 70,
+      "sugar": 70,
+      "sodium": 5
+    },
+    "tests": [],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1103000002",
+    "category_code": "03",
+    "category": "03豆類堅果",
+    "status": "執行",
+    "name": "紅豆",
+    "brand": "萬丹",
+    "spec": "30kg/袋",
+    "label_name": "紅豆",
+    "sub_ingredients": [],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2025-01-15",
+    "supplier_id": "S04",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "HACCP"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 330,
+      "protein": 20,
+      "fat": 1,
+      "sat": 0.2,
+      "trans": 0,
+      "carb": 60,
+      "sugar": 2,
+      "sodium": 5
+    },
+    "tests": [
+      {
+        "test": "農藥殘留",
+        "report_date": "2026-01-20",
+        "expiry": "2027-01-20",
+        "lab": "全國公證（模擬）"
+      },
+      {
+        "test": "重金屬",
+        "report_date": "2026-01-20",
+        "expiry": "2027-01-20",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "RM05",
+    "packaging": null
+  },
+  {
+    "mat_id": "1103000003",
+    "category_code": "03",
+    "category": "03豆類堅果",
+    "status": "執行",
+    "name": "綠豆仁",
+    "brand": "",
+    "spec": "25kg/袋",
+    "label_name": "綠豆仁",
+    "sub_ingredients": [],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "緬甸",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2023-03-02",
+    "supplier_id": "S04",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "HACCP"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 340,
+      "protein": 22,
+      "fat": 1,
+      "sat": 0.3,
+      "trans": 0,
+      "carb": 60,
+      "sugar": 2,
+      "sodium": 5
+    },
+    "tests": [
+      {
+        "test": "農藥殘留",
+        "report_date": "2025-08-11",
+        "expiry": "2026-08-11",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "RM10",
+    "packaging": null
+  },
+  {
+    "mat_id": "1103000005",
+    "category_code": "03",
+    "category": "03豆類堅果",
+    "status": "執行",
+    "name": "芋頭",
+    "brand": "大甲",
+    "spec": "20kg/箱",
+    "label_name": "芋頭",
+    "sub_ingredients": [],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "冷凍",
+    "inner_pack": "PE 袋",
+    "spec_sheet_date": "2024-09-09",
+    "supplier_id": "S04",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "HACCP"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 120,
+      "protein": 2,
+      "fat": 0.3,
+      "sat": 0,
+      "trans": 0,
+      "carb": 27,
+      "sugar": 1,
+      "sodium": 5
+    },
+    "tests": [
+      {
+        "test": "農藥殘留",
+        "report_date": "2026-09-15",
+        "expiry": "2027-09-15",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "RM09",
+    "packaging": null
+  },
+  {
+    "mat_id": "1103000006",
+    "category_code": "03",
+    "category": "03豆類堅果",
+    "status": "執行",
+    "name": "黑芝麻粉",
+    "brand": "",
+    "spec": "20kg/袋",
+    "label_name": "黑芝麻",
+    "sub_ingredients": [],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [
+      "芝麻"
+    ],
+    "gmo": "不適用",
+    "origin": "巴拉圭",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2024-02-27",
+    "supplier_id": "S04",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "HACCP"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 570,
+      "protein": 18,
+      "fat": 50,
+      "sat": 7,
+      "trans": 0,
+      "carb": 20,
+      "sugar": 1,
+      "sodium": 10
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-03-01",
+        "expiry": "2027-03-01",
+        "lab": "全國公證（模擬）"
+      },
+      {
+        "test": "真菌毒素",
+        "report_date": "2026-03-01",
+        "expiry": "2027-03-01",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "RM06",
+    "packaging": null
+  },
+  {
+    "mat_id": "1103000007",
+    "category_code": "03",
+    "category": "03豆類堅果",
+    "status": "執行",
+    "name": "花生粉",
+    "brand": "",
+    "spec": "20kg/袋",
+    "label_name": "花生",
+    "sub_ingredients": [],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [
+      "花生"
+    ],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2024-02-27",
+    "supplier_id": "S04",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "HACCP"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 580,
+      "protein": 26,
+      "fat": 48,
+      "sat": 7,
+      "trans": 0,
+      "carb": 18,
+      "sugar": 4,
+      "sodium": 10
+    },
+    "tests": [
+      {
+        "test": "真菌毒素",
+        "report_date": "2026-07-03",
+        "expiry": "2027-07-03",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "RM07",
+    "packaging": null
+  },
+  {
+    "mat_id": "1103000009",
+    "category_code": "03",
+    "category": "03豆類堅果",
+    "status": "執行",
+    "name": "抹茶粉",
+    "brand": "宇治",
+    "spec": "1kg/包",
+    "label_name": "抹茶粉",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-03-31"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "日本（京都府）",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2025-06-10",
+    "supplier_id": "S11",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 320,
+      "protein": 30,
+      "fat": 5,
+      "sat": 1,
+      "trans": 0,
+      "carb": 40,
+      "sugar": 1,
+      "sodium": 10
+    },
+    "tests": [
+      {
+        "test": "農藥殘留",
+        "report_date": "2026-06-20",
+        "expiry": "2027-06-20",
+        "lab": "全國公證（模擬）"
+      },
+      {
+        "test": "重金屬",
+        "report_date": "2026-06-20",
+        "expiry": "2027-06-20",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "RM15",
+    "packaging": null
+  },
+  {
+    "mat_id": "1104000001",
+    "category_code": "04",
+    "category": "04油脂乳品",
+    "status": "執行",
+    "name": "大豆沙拉油",
+    "brand": "",
+    "spec": "18L/桶",
+    "label_name": "大豆油",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-01-31"
+    },
+    "allergens": [
+      "大豆"
+    ],
+    "gmo": "基因改造大豆加工製成，已不含基因改造成分",
+    "origin": "台灣（美國大豆）",
+    "storage": "冷藏",
+    "inner_pack": "塑膠桶",
+    "spec_sheet_date": "2024-07-19",
+    "supplier_id": "S03",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000",
+      "HACCP"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 900,
+      "protein": 0,
+      "fat": 100,
+      "sat": 15,
+      "trans": 0.5,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-07-22",
+        "expiry": "2027-07-22",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "RM08",
+    "packaging": null
+  },
+  {
+    "mat_id": "1104000003",
+    "category_code": "04",
+    "category": "04油脂乳品",
+    "status": "執行",
+    "name": "無水奶油",
+    "brand": "",
+    "spec": "25kg/箱",
+    "label_name": "奶油",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-01-31"
+    },
+    "allergens": [
+      "乳製品"
+    ],
+    "gmo": "不適用",
+    "origin": "紐西蘭",
+    "storage": "冷藏",
+    "inner_pack": "PE 袋",
+    "spec_sheet_date": "2023-12-01",
+    "supplier_id": "S03",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000",
+      "HACCP"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 740,
+      "protein": 0.6,
+      "fat": 82,
+      "sat": 52,
+      "trans": 3,
+      "carb": 0.6,
+      "sugar": 0.6,
+      "sodium": 10
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-02-02",
+        "expiry": "2027-02-02",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "RM12",
+    "packaging": null
+  },
+  {
+    "mat_id": "1104000004",
+    "category_code": "04",
+    "category": "04油脂乳品",
+    "status": "執行",
+    "name": "動物性鮮奶油",
+    "brand": "",
+    "spec": "1L/盒",
+    "label_name": "鮮奶油",
+    "sub_ingredients": [],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [
+      "乳製品"
+    ],
+    "gmo": "不適用",
+    "origin": "法國",
+    "storage": "冷藏",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2025-03-03",
+    "supplier_id": "S03",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000",
+      "HACCP"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 340,
+      "protein": 2,
+      "fat": 36,
+      "sat": 23,
+      "trans": 1,
+      "carb": 3,
+      "sugar": 3,
+      "sodium": 40
+    },
+    "tests": [
+      {
+        "test": "微生物",
+        "report_date": "2026-03-10",
+        "expiry": "2027-03-10",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "RM11",
+    "packaging": null
+  },
+  {
+    "mat_id": "1104000006",
+    "category_code": "04",
+    "category": "04油脂乳品",
+    "status": "執行",
+    "name": "全脂奶粉",
+    "brand": "",
+    "spec": "25kg/袋",
+    "label_name": "全脂奶粉",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-01-31"
+    },
+    "allergens": [
+      "乳製品"
+    ],
+    "gmo": "不適用",
+    "origin": "紐西蘭",
+    "storage": "冷藏",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2022-08-16",
+    "supplier_id": "S03",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000",
+      "HACCP"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 500,
+      "protein": 26,
+      "fat": 27,
+      "sat": 17,
+      "trans": 1,
+      "carb": 38,
+      "sugar": 38,
+      "sodium": 370
+    },
+    "tests": [
+      {
+        "test": "三聚氰胺",
+        "report_date": "2025-06-01",
+        "expiry": "2026-06-01",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1105000001",
+    "category_code": "05",
+    "category": "05果醬果粒",
+    "status": "執行",
+    "name": "草莓果醬",
+    "brand": "果肉 40%",
+    "spec": "5kg/桶",
+    "label_name": "草莓果醬",
+    "sub_ingredients": [
+      "砂糖",
+      "草莓",
+      "果膠",
+      "檸檬酸"
+    ],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-02-10"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "冷藏",
+    "inner_pack": "塑膠桶",
+    "spec_sheet_date": "2024-10-28",
+    "supplier_id": "S09",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 250,
+      "protein": 0.4,
+      "fat": 0.1,
+      "sat": 0,
+      "trans": 0,
+      "carb": 62,
+      "sugar": 55,
+      "sodium": 15
+    },
+    "tests": [
+      {
+        "test": "微生物",
+        "report_date": "2026-10-30",
+        "expiry": "2027-10-30",
+        "lab": "全國公證（模擬）"
+      },
+      {
+        "test": "防腐劑",
+        "report_date": "2026-10-30",
+        "expiry": "2027-10-30",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "RM13",
+    "packaging": null
+  },
+  {
+    "mat_id": "1105000003",
+    "category_code": "05",
+    "category": "05果醬果粒",
+    "status": "執行",
+    "name": "椰果",
+    "brand": "糖漬",
+    "spec": "10kg/桶",
+    "label_name": "椰果",
+    "sub_ingredients": [
+      "椰子水",
+      "砂糖"
+    ],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-02-10"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "菲律賓",
+    "storage": "常溫",
+    "inner_pack": "塑膠桶",
+    "spec_sheet_date": "2023-07-07",
+    "supplier_id": "S09",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 30,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 8,
+      "sugar": 6,
+      "sodium": 5
+    },
+    "tests": [
+      {
+        "test": "微生物",
+        "report_date": "2025-12-20",
+        "expiry": "2026-12-20",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "RM19",
+    "packaging": null
+  },
+  {
+    "mat_id": "1105000004",
+    "category_code": "05",
+    "category": "05果醬果粒",
+    "status": "執行",
+    "name": "果凍粉",
+    "brand": "",
+    "spec": "20kg/袋",
+    "label_name": "果凍粉",
+    "sub_ingredients": [
+      "砂糖",
+      "鹿角菜膠",
+      "刺槐豆膠",
+      "氯化鉀"
+    ],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-02-10"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2024-04-15",
+    "supplier_id": "S09",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 300,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 78,
+      "sugar": 10,
+      "sodium": 100
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-04-18",
+        "expiry": "2027-04-18",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "RM18",
+    "packaging": null
+  },
+  {
+    "mat_id": "1105000005",
+    "category_code": "05",
+    "category": "05果醬果粒",
+    "status": "執行",
+    "name": "海苔片",
+    "brand": "岩烤",
+    "spec": "500g/包",
+    "label_name": "海苔",
+    "sub_ingredients": [],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "韓國",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2025-05-05",
+    "supplier_id": "S04",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "HACCP"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 300,
+      "protein": 40,
+      "fat": 3,
+      "sat": 0.5,
+      "trans": 0,
+      "carb": 40,
+      "sugar": 1,
+      "sodium": 1500
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-05-10",
+        "expiry": "2027-05-10",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "RM17",
+    "packaging": null
+  },
+  {
+    "mat_id": "1401000028",
+    "category_code": "09",
+    "category": "09食添類(黏稠劑)",
+    "status": "執行",
+    "name": "修飾澱粉(SAUCETEC)HP5",
+    "brand": "恆川",
+    "spec": "HALAL,25KG/包",
+    "label_name": "修飾澱粉",
+    "sub_ingredients": [
+      "羥丙基磷酸二澱粉"
+    ],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-08-31"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "泰國",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2020-05-27",
+    "supplier_id": "S07",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO9001",
+      "FSSC22000"
+    ],
+    "e_number": "E1442",
+    "add_reg_code": "TFAB0M307793339",
+    "permit": {
+      "no": "衛部添輸字第307925號",
+      "expiry": "2024-08-26"
+    },
+    "usage_scope": "可於各類食品中視實際需要適量使用",
+    "nutrition": {
+      "kcal": 350,
+      "protein": 0.2,
+      "fat": 0.1,
+      "sat": 0,
+      "trans": 0,
+      "carb": 87,
+      "sugar": 0,
+      "sodium": 50
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2025-03-18",
+        "expiry": "2026-03-18",
+        "lab": "SGS（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1401000029",
+    "category_code": "09",
+    "category": "09食添類(黏稠劑)",
+    "status": "執行",
+    "name": "修飾澱粉CB-685",
+    "brand": "品冠",
+    "spec": "25kg/包",
+    "label_name": "修飾澱粉",
+    "sub_ingredients": [
+      "乙醯化己二酸二澱粉"
+    ],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "泰國",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2019-01-11",
+    "supplier_id": "S08",
+    "maker_reg_no": "F-180611745-00001-5",
+    "factory_reg_no": "65001127",
+    "quality_certs": [
+      "GMP",
+      "HACCP",
+      "ISO22000"
+    ],
+    "e_number": "E1422",
+    "add_reg_code": "TFAB0C339985337",
+    "permit": {
+      "no": "衛部添輸字第339985號",
+      "expiry": "2031-01-11"
+    },
+    "usage_scope": "可於各類食品中視實際需要適量使用",
+    "nutrition": {
+      "kcal": 350,
+      "protein": 0.2,
+      "fat": 0.1,
+      "sat": 0,
+      "trans": 0,
+      "carb": 87,
+      "sugar": 0,
+      "sodium": 50
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-02-11",
+        "expiry": "2027-02-11",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1401000030",
+    "category_code": "09",
+    "category": "09食添類(黏稠劑)",
+    "status": "停用",
+    "name": "利樂膠 GX",
+    "brand": "誠馨",
+    "spec": "1kg*20包/箱",
+    "label_name": "利樂膠",
+    "sub_ingredients": [],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "未提供",
+    "origin": "",
+    "storage": "常溫",
+    "inner_pack": "PE 袋",
+    "spec_sheet_date": null,
+    "supplier_id": "S12",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "FSSC22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1401000031",
+    "category_code": "09",
+    "category": "09食添類(黏稠劑)",
+    "status": "執行",
+    "name": "修飾澱粉(ACETATE)S-TEX",
+    "brand": "恆川",
+    "spec": "HALAL,25KG/包",
+    "label_name": "修飾澱粉",
+    "sub_ingredients": [
+      "醋酸澱粉"
+    ],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-08-31"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "泰國",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2020-05-27",
+    "supplier_id": "S07",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO9001",
+      "FSSC22000"
+    ],
+    "e_number": "E1420",
+    "add_reg_code": "TFAB0M307095334",
+    "permit": {
+      "no": "衛部添輸字第307095號",
+      "expiry": "2027-06-30"
+    },
+    "usage_scope": "可於各類食品中視實際需要適量使用",
+    "nutrition": {
+      "kcal": 350,
+      "protein": 0.2,
+      "fat": 0.1,
+      "sat": 0,
+      "trans": 0,
+      "carb": 87,
+      "sugar": 0,
+      "sodium": 50
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2025-12-01",
+        "expiry": "2026-12-01",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1401000032",
+    "category_code": "09",
+    "category": "09食添類(黏稠劑)",
+    "status": "停用",
+    "name": "修飾澱粉M2589(CN)",
+    "brand": "品冠",
+    "spec": "25kg/包",
+    "label_name": "修飾澱粉",
+    "sub_ingredients": [
+      "乙醯化己二酸二澱粉"
+    ],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "未提供",
+    "origin": "",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": null,
+    "supplier_id": "S08",
+    "maker_reg_no": "F-180611745-00001-5",
+    "factory_reg_no": "65001127",
+    "quality_certs": [
+      "GMP",
+      "HACCP",
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1401000033",
+    "category_code": "09",
+    "category": "09食添類(黏稠劑)",
+    "status": "停用",
+    "name": "修飾澱粉TD-30",
+    "brand": "品冠",
+    "spec": "25kg/包",
+    "label_name": "修飾澱粉",
+    "sub_ingredients": [
+      "磷酸二澱粉"
+    ],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "未提供",
+    "origin": "",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": null,
+    "supplier_id": "S08",
+    "maker_reg_no": "F-180611745-00001-5",
+    "factory_reg_no": "65001127",
+    "quality_certs": [
+      "GMP",
+      "HACCP",
+      "ISO22000"
+    ],
+    "e_number": "E1412",
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1401000035",
+    "category_code": "09",
+    "category": "09食添類(黏稠劑)",
+    "status": "執行",
+    "name": "修飾澱粉507",
+    "brand": "恆川",
+    "spec": "HALAL,25KG/包",
+    "label_name": "修飾澱粉",
+    "sub_ingredients": [
+      "乙醯化己二酸二澱粉"
+    ],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-08-31"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "泰國",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2020-07-30",
+    "supplier_id": "S07",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO9001",
+      "FSSC22000"
+    ],
+    "e_number": "E1422",
+    "add_reg_code": "TFAB0M304385333",
+    "permit": {
+      "no": "衛部添輸字第304385號",
+      "expiry": "2030-03-31"
+    },
+    "usage_scope": "可於各類食品中視實際需要適量使用",
+    "nutrition": {
+      "kcal": 350,
+      "protein": 0.2,
+      "fat": 0.1,
+      "sat": 0,
+      "trans": 0,
+      "carb": 87,
+      "sugar": 0,
+      "sodium": 50
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-03-31",
+        "expiry": "2027-03-31",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1401000036",
+    "category_code": "09",
+    "category": "09食添類(黏稠劑)",
+    "status": "執行",
+    "name": "修飾澱粉506",
+    "brand": "恆川",
+    "spec": "HALAL,25KG/包",
+    "label_name": "修飾澱粉",
+    "sub_ingredients": [
+      "乙醯化磷酸二澱粉"
+    ],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-08-31"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "泰國",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2023-08-04",
+    "supplier_id": "S07",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO9001",
+      "FSSC22000"
+    ],
+    "e_number": "E1414",
+    "add_reg_code": "TFAB0C336845339",
+    "permit": {
+      "no": "衛部添輸字第336845號",
+      "expiry": "2027-05-03"
+    },
+    "usage_scope": "可於各類食品中視實際需要適量使用",
+    "nutrition": {
+      "kcal": 350,
+      "protein": 0.2,
+      "fat": 0.1,
+      "sat": 0,
+      "trans": 0,
+      "carb": 87,
+      "sugar": 0,
+      "sodium": 50
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-05-03",
+        "expiry": "2027-05-03",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1401000038",
+    "category_code": "09",
+    "category": "09食添類(黏稠劑)",
+    "status": "執行",
+    "name": "糯米修飾澱粉TTM-329002-T25",
+    "brand": "品冠",
+    "spec": "25kg/袋",
+    "label_name": "修飾澱粉",
+    "sub_ingredients": [
+      "磷酸二澱粉",
+      "羥丙基磷酸二澱粉"
+    ],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "泰國",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": null,
+    "supplier_id": "S08",
+    "maker_reg_no": "F-180611745-00001-5",
+    "factory_reg_no": "65001127",
+    "quality_certs": [
+      "GMP",
+      "HACCP",
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 350,
+      "protein": 0.2,
+      "fat": 0.1,
+      "sat": 0,
+      "trans": 0,
+      "carb": 87,
+      "sugar": 0,
+      "sodium": 50
+    },
+    "tests": [],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1401000039",
+    "category_code": "09",
+    "category": "09食添類(黏稠劑)",
+    "status": "執行",
+    "name": "三仙膠(玉米糖膠)Ziboxan F80",
+    "brand": "新禾",
+    "spec": "HALAL,1kg/包",
+    "label_name": "玉米糖膠",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-02-10"
+    },
+    "allergens": [],
+    "gmo": "未提供",
+    "origin": "中國",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2022-09-01",
+    "supplier_id": "S09",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000"
+    ],
+    "e_number": "E415",
+    "add_reg_code": "TFAA0N337936331",
+    "permit": {
+      "no": "衛部添輸字第337936號",
+      "expiry": "2026-09-30"
+    },
+    "usage_scope": "可於各類食品中視實際需要適量使用",
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2025-09-30",
+        "expiry": "2026-09-30",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1401000040",
+    "category_code": "09",
+    "category": "09食添類(黏稠劑)",
+    "status": "執行",
+    "name": "修飾澱粉TGD-301",
+    "brand": "恆川",
+    "spec": "HALAL,25KG/包",
+    "label_name": "修飾澱粉",
+    "sub_ingredients": [
+      "羥丙基磷酸二澱粉"
+    ],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-08-31"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "泰國",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2021-12-18",
+    "supplier_id": "S07",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO9001",
+      "FSSC22000"
+    ],
+    "e_number": "E1442",
+    "add_reg_code": "TFAB0C339872332",
+    "permit": {
+      "no": "衛部添輸字第339872號",
+      "expiry": "2024-12-18"
+    },
+    "usage_scope": "可於各類食品中視實際需要適量使用",
+    "nutrition": {
+      "kcal": 350,
+      "protein": 0.2,
+      "fat": 0.1,
+      "sat": 0,
+      "trans": 0,
+      "carb": 87,
+      "sugar": 0,
+      "sodium": 50
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2024-12-01",
+        "expiry": "2025-12-01",
+        "lab": "SGS（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1401000041",
+    "category_code": "09",
+    "category": "09食添類(黏稠劑)",
+    "status": "執行",
+    "name": "修飾澱粉06205(CN)",
+    "brand": "品冠",
+    "spec": "HALAL,25kg/包",
+    "label_name": "修飾澱粉",
+    "sub_ingredients": [
+      "乙醯化己二酸二澱粉"
+    ],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2026-12-20"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "中國",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2023-08-04",
+    "supplier_id": "S08",
+    "maker_reg_no": "F-180611745-00001-5",
+    "factory_reg_no": "65001127",
+    "quality_certs": [
+      "GMP",
+      "HACCP",
+      "ISO22000"
+    ],
+    "e_number": "E1422",
+    "add_reg_code": "TFAB0M300734337",
+    "permit": {
+      "no": "衛部添輸字第300734號",
+      "expiry": "2025-04-16"
+    },
+    "usage_scope": "可於各類食品中視實際需要適量使用",
+    "nutrition": {
+      "kcal": 350,
+      "protein": 0.2,
+      "fat": 0.1,
+      "sat": 0,
+      "trans": 0,
+      "carb": 87,
+      "sugar": 0,
+      "sodium": 50
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2025-04-01",
+        "expiry": "2026-04-01",
+        "lab": "SGS（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1401000042",
+    "category_code": "09",
+    "category": "09食添類(黏稠劑)",
+    "status": "執行",
+    "name": "結蘭膠",
+    "brand": "誠馨",
+    "spec": "HALAL,1kg/包",
+    "label_name": "結蘭膠",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-05-31"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "中國",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2024-11-02",
+    "supplier_id": "S12",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "FSSC22000"
+    ],
+    "e_number": "E418",
+    "add_reg_code": "TFAA0N337477331",
+    "permit": {
+      "no": "衛部添輸字第007477號",
+      "expiry": "2027-08-12"
+    },
+    "usage_scope": "可於各類食品中視實際需要適量使用",
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-08-12",
+        "expiry": "2027-08-12",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1401000043",
+    "category_code": "09",
+    "category": "09食添類(黏稠劑)",
+    "status": "執行",
+    "name": "鹿角菜膠",
+    "brand": "新禾",
+    "spec": "25kg/包",
+    "label_name": "鹿角菜膠",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-02-10"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "菲律賓",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2024-06-30",
+    "supplier_id": "S09",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000"
+    ],
+    "e_number": "E407",
+    "add_reg_code": "TFAA0N334402330",
+    "permit": {
+      "no": "衛部添輸字第334402號",
+      "expiry": "2027-02-15"
+    },
+    "usage_scope": "可於各類食品中視實際需要適量使用",
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-06-30",
+        "expiry": "2027-06-30",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1402000001",
+    "category_code": "10",
+    "category": "10食添類(香料)",
+    "status": "停用",
+    "name": "香蕉油",
+    "brand": "有昌",
+    "spec": "1kg/瓶",
+    "label_name": "香料",
+    "sub_ingredients": [],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "未提供",
+    "origin": "",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": null,
+    "supplier_id": "S11",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1402000002",
+    "category_code": "10",
+    "category": "10食添類(香料)",
+    "status": "停用",
+    "name": "Wheatgrass(小麥草)Fla-510072",
+    "brand": "潤富",
+    "spec": "1kg/桶",
+    "label_name": "香料",
+    "sub_ingredients": [],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "未提供",
+    "origin": "",
+    "storage": "常溫",
+    "inner_pack": "塑膠桶",
+    "spec_sheet_date": null,
+    "supplier_id": "S10",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1402000004",
+    "category_code": "10",
+    "category": "10食添類(香料)",
+    "status": "停用",
+    "name": "Peach(水蜜桃)Fla-986-057",
+    "brand": "有昌",
+    "spec": "HALAL,1kg/罐",
+    "label_name": "香料",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "未提供",
+    "origin": "",
+    "storage": "常溫",
+    "inner_pack": "鋁罐",
+    "spec_sheet_date": null,
+    "supplier_id": "S11",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1402000007",
+    "category_code": "10",
+    "category": "10食添類(香料)",
+    "status": "執行",
+    "name": "北海道牛奶香料-TF027",
+    "brand": "品冠",
+    "spec": "1kg/罐",
+    "label_name": "香料",
+    "sub_ingredients": [
+      "丙二醇",
+      "香料"
+    ],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [
+      "乳製品"
+    ],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "鋁罐",
+    "spec_sheet_date": "2023-05-17",
+    "supplier_id": "S08",
+    "maker_reg_no": "F-180611745-00001-5",
+    "factory_reg_no": "65001127",
+    "quality_certs": [
+      "GMP",
+      "HACCP",
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": "TFA43333203170",
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1402000008",
+    "category_code": "10",
+    "category": "10食添類(香料)",
+    "status": "執行",
+    "name": "草莓香料SFA-2201",
+    "brand": "潤富",
+    "spec": "1kg/桶",
+    "label_name": "香料",
+    "sub_ingredients": [
+      "丙二醇",
+      "香料"
+    ],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-01-31"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "塑膠桶",
+    "spec_sheet_date": "2024-12-02",
+    "supplier_id": "S10",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": "TFA43333977340",
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1402000009",
+    "category_code": "10",
+    "category": "10食添類(香料)",
+    "status": "執行",
+    "name": "芋頭香料TR-338",
+    "brand": "有昌",
+    "spec": "HALAL,1kg/罐",
+    "label_name": "香料",
+    "sub_ingredients": [
+      "丙二醇",
+      "香料",
+      "焦糖色素"
+    ],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-03-31"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "鋁罐",
+    "spec_sheet_date": "2021-04-08",
+    "supplier_id": "S11",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": "TFA43333588709",
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1402000010",
+    "category_code": "10",
+    "category": "10食添類(香料)",
+    "status": "執行",
+    "name": "香草香料VN-101",
+    "brand": "有昌",
+    "spec": "HALAL,1kg/罐",
+    "label_name": "香料",
+    "sub_ingredients": [
+      "丙二醇",
+      "香料"
+    ],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-03-31"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "鋁罐",
+    "spec_sheet_date": "2024-07-01",
+    "supplier_id": "S11",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": "TFA43333230922",
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1403000003",
+    "category_code": "11",
+    "category": "11食添類(色素)",
+    "status": "執行",
+    "name": "梔子黃色素",
+    "brand": "品冠",
+    "spec": "1kg/包",
+    "label_name": "梔子黃色素",
+    "sub_ingredients": [],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "日本（靜岡縣）",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2024-01-25",
+    "supplier_id": "S08",
+    "maker_reg_no": "—",
+    "factory_reg_no": "65001127",
+    "quality_certs": [
+      "GMP",
+      "HACCP",
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": "TFAB0M303649338",
+    "permit": {
+      "no": "衛部添輸字第303649號",
+      "expiry": "2028-06-30"
+    },
+    "usage_scope": "可於各類食品中視實際需要適量使用",
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-01-25",
+        "expiry": "2027-01-25",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1403000005",
+    "category_code": "11",
+    "category": "11食添類(色素)",
+    "status": "執行",
+    "name": "紅麴色素",
+    "brand": "新禾",
+    "spec": "1kg/包",
+    "label_name": "紅麴色素",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-02-10"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "紙袋（內襯 PE）",
+    "spec_sheet_date": "2023-12-20",
+    "supplier_id": "S09",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": "TFAA0N331037332",
+    "permit": {
+      "no": "衛部添製字第331037號",
+      "expiry": "2026-12-31"
+    },
+    "usage_scope": "可於各類食品中視實際需要適量使用",
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2025-12-20",
+        "expiry": "2026-12-20",
+        "lab": "全國公證（模擬）"
+      },
+      {
+        "test": "橘黴素",
+        "report_date": "2025-12-20",
+        "expiry": "2026-12-20",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1403000006",
+    "category_code": "11",
+    "category": "11食添類(色素)",
+    "status": "停用",
+    "name": "食用紅色六號",
+    "brand": "品冠",
+    "spec": "500g/罐",
+    "label_name": "食用紅色六號",
+    "sub_ingredients": [],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "未提供",
+    "origin": "",
+    "storage": "常溫",
+    "inner_pack": "鋁罐",
+    "spec_sheet_date": null,
+    "supplier_id": "S08",
+    "maker_reg_no": "—",
+    "factory_reg_no": "65001127",
+    "quality_certs": [
+      "GMP",
+      "HACCP",
+      "ISO22000"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1404000002",
+    "category_code": "12",
+    "category": "12食添類(防腐保濕)",
+    "status": "執行",
+    "name": "己二烯酸鉀",
+    "brand": "品冠",
+    "spec": "25kg/箱",
+    "label_name": "己二烯酸鉀",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2026-12-20"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "中國",
+    "storage": "常溫",
+    "inner_pack": "PE 袋",
+    "spec_sheet_date": "2024-09-30",
+    "supplier_id": "S08",
+    "maker_reg_no": "—",
+    "factory_reg_no": "65001127",
+    "quality_certs": [
+      "GMP",
+      "HACCP",
+      "ISO22000"
+    ],
+    "e_number": "E202",
+    "add_reg_code": "TFAB0M300993335",
+    "permit": {
+      "no": "衛部添輸字第300993號",
+      "expiry": "2027-10-01"
+    },
+    "usage_scope": "用於麻糬、餡料等，用量以 Sorbic Acid 計為 1.0 g/kg 以下",
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-09-30",
+        "expiry": "2027-09-30",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1404000004",
+    "category_code": "12",
+    "category": "12食添類(防腐保濕)",
+    "status": "執行",
+    "name": "山梨醇液",
+    "brand": "新禾",
+    "spec": "300kg/桶",
+    "label_name": "山梨醇",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2027-02-10"
+    },
+    "allergens": [],
+    "gmo": "未提供",
+    "origin": "印尼",
+    "storage": "常溫",
+    "inner_pack": "塑膠桶",
+    "spec_sheet_date": "2025-01-10",
+    "supplier_id": "S09",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO22000"
+    ],
+    "e_number": "E420",
+    "add_reg_code": "TFAB0M307588336",
+    "permit": {
+      "no": "衛部添輸字第307588號",
+      "expiry": "2029-05-31"
+    },
+    "usage_scope": "可於各類食品中視實際需要適量使用",
+    "nutrition": {
+      "kcal": 260,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 70,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2026-01-10",
+        "expiry": "2027-01-10",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "1404000005",
+    "category_code": "12",
+    "category": "12食添類(防腐保濕)",
+    "status": "執行",
+    "name": "食品級甘油",
+    "brand": "品冠",
+    "spec": "250kg/桶",
+    "label_name": "甘油",
+    "sub_ingredients": [],
+    "halal": true,
+    "halal_cert": {
+      "body": "台灣清真產業品質保證推廣協會（模擬）",
+      "expiry": "2026-12-20"
+    },
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "馬來西亞",
+    "storage": "常溫",
+    "inner_pack": "塑膠桶",
+    "spec_sheet_date": "2022-02-14",
+    "supplier_id": "S08",
+    "maker_reg_no": "—",
+    "factory_reg_no": "65001127",
+    "quality_certs": [
+      "GMP",
+      "HACCP",
+      "ISO22000"
+    ],
+    "e_number": "E422",
+    "add_reg_code": "TFAB0M336622334",
+    "permit": {
+      "no": "衛部添輸字第336622號",
+      "expiry": "2026-03-01"
+    },
+    "usage_scope": "可於各類食品中視實際需要適量使用",
+    "nutrition": {
+      "kcal": 400,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 100,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [
+      {
+        "test": "重金屬",
+        "report_date": "2025-02-14",
+        "expiry": "2026-02-14",
+        "lab": "SGS（模擬）"
+      }
+    ],
+    "item_ref": null,
+    "packaging": null
+  },
+  {
+    "mat_id": "2101000003",
+    "category_code": "21",
+    "category": "21包材(內包)",
+    "status": "執行",
+    "name": "PE 經濟包袋",
+    "brand": "東昇",
+    "spec": "1000個/箱",
+    "label_name": null,
+    "sub_ingredients": [],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "—",
+    "spec_sheet_date": "2024-03-01",
+    "supplier_id": "S05",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO9001"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [
+      {
+        "test": "溶出試驗",
+        "report_date": "2026-03-01",
+        "expiry": "2027-03-01",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "PK01",
+    "packaging": {
+      "material": "PE",
+      "contact": true
+    }
+  },
+  {
+    "mat_id": "2101000005",
+    "category_code": "21",
+    "category": "21包材(內包)",
+    "status": "執行",
+    "name": "PP 果凍杯 120ml",
+    "brand": "東昇",
+    "spec": "2000個/箱",
+    "label_name": null,
+    "sub_ingredients": [],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "—",
+    "spec_sheet_date": "2021-06-15",
+    "supplier_id": "S05",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO9001"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [
+      {
+        "test": "溶出試驗",
+        "report_date": "2024-06-15",
+        "expiry": "2025-06-15",
+        "lab": "SGS（模擬）"
+      }
+    ],
+    "item_ref": "PK09",
+    "packaging": {
+      "material": "PP",
+      "contact": true
+    }
+  },
+  {
+    "mat_id": "2101000006",
+    "category_code": "21",
+    "category": "21包材(內包)",
+    "status": "執行",
+    "name": "冷凍盒（PET 內盒）",
+    "brand": "東昇",
+    "spec": "500個/箱",
+    "label_name": null,
+    "sub_ingredients": [],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "—",
+    "spec_sheet_date": "2024-11-11",
+    "supplier_id": "S05",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO9001"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [
+      {
+        "test": "溶出試驗",
+        "report_date": "2026-11-11",
+        "expiry": "2027-11-11",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "PK06",
+    "packaging": {
+      "material": "PET",
+      "contact": true
+    }
+  },
+  {
+    "mat_id": "2101000008",
+    "category_code": "21",
+    "category": "21包材(內包)",
+    "status": "執行",
+    "name": "內托（PS）",
+    "brand": "東昇",
+    "spec": "1000個/箱",
+    "label_name": null,
+    "sub_ingredients": [],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "—",
+    "spec_sheet_date": "2023-02-20",
+    "supplier_id": "S05",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO9001"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [
+      {
+        "test": "溶出試驗",
+        "report_date": "2025-02-20",
+        "expiry": "2026-02-20",
+        "lab": "SGS（模擬）"
+      }
+    ],
+    "item_ref": "PK04",
+    "packaging": {
+      "material": "PS",
+      "contact": true
+    }
+  },
+  {
+    "mat_id": "2102000002",
+    "category_code": "22",
+    "category": "22包材(外包)",
+    "status": "執行",
+    "name": "精裝紙盒",
+    "brand": "立美",
+    "spec": "500個/綑",
+    "label_name": null,
+    "sub_ingredients": [],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "—",
+    "spec_sheet_date": "2024-05-20",
+    "supplier_id": "S06",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "FSC"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [
+      {
+        "test": "螢光劑",
+        "report_date": "2026-05-20",
+        "expiry": "2027-05-20",
+        "lab": "全國公證（模擬）"
+      }
+    ],
+    "item_ref": "PK02",
+    "packaging": {
+      "material": "紙",
+      "contact": false
+    }
+  },
+  {
+    "mat_id": "2102000004",
+    "category_code": "22",
+    "category": "22包材(外包)",
+    "status": "執行",
+    "name": "麻糬禮盒",
+    "brand": "立美",
+    "spec": "200個/綑",
+    "label_name": null,
+    "sub_ingredients": [],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "—",
+    "spec_sheet_date": "2024-05-20",
+    "supplier_id": "S06",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "FSC"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [],
+    "item_ref": "PK03",
+    "packaging": {
+      "material": "紙",
+      "contact": false
+    }
+  },
+  {
+    "mat_id": "2102000009",
+    "category_code": "22",
+    "category": "22包材(外包)",
+    "status": "執行",
+    "name": "外箱（瓦楞）",
+    "brand": "東昇",
+    "spec": "100個/綑",
+    "label_name": null,
+    "sub_ingredients": [],
+    "halal": false,
+    "halal_cert": null,
+    "allergens": [],
+    "gmo": "不適用",
+    "origin": "台灣",
+    "storage": "常溫",
+    "inner_pack": "—",
+    "spec_sheet_date": "2022-01-05",
+    "supplier_id": "S05",
+    "maker_reg_no": "—",
+    "factory_reg_no": "—",
+    "quality_certs": [
+      "ISO9001"
+    ],
+    "e_number": null,
+    "add_reg_code": null,
+    "permit": null,
+    "usage_scope": null,
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "fat": 0,
+      "sat": 0,
+      "trans": 0,
+      "carb": 0,
+      "sugar": 0,
+      "sodium": 0
+    },
+    "tests": [],
+    "item_ref": "PK08",
+    "packaging": {
+      "material": "瓦楞紙",
+      "contact": false
+    }
+  }
+]

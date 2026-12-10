@@ -1,0 +1,71 @@
+[
+  {
+    "customer_id": "C02",
+    "name": "禾悅連鎖超商",
+    "template": "禾悅 供應商產品規格書（2025 版）",
+    "sections": [
+      "產品基本資料",
+      "成分與過敏原",
+      "營養標示",
+      "基改／清真／葷素",
+      "微生物規格",
+      "QC 工程表",
+      "附件"
+    ],
+    "rules": {
+      "spec_sheet_years": 3,
+      "product_tests": [
+        "微生物",
+        "營養標示"
+      ],
+      "material_tests": {
+        "02": [
+          "塑化劑"
+        ],
+        "03": [
+          "農藥殘留"
+        ]
+      }
+    },
+    "note": "超商通路要求糖類原料附塑化劑檢驗、原料品規書 3 年內"
+  },
+  {
+    "customer_id": "C01",
+    "name": "日昇食品",
+    "template": "日昇 ODM 產品資料表（2024 版）",
+    "sections": [
+      "產品基本資料",
+      "成分與過敏原",
+      "營養標示",
+      "附件"
+    ],
+    "rules": {
+      "spec_sheet_years": 5,
+      "product_tests": [
+        "微生物"
+      ],
+      "material_tests": {}
+    },
+    "note": "格式較簡單，著重成分與營養標示"
+  },
+  {
+    "customer_id": "C04",
+    "name": "京禾伴手禮",
+    "template": "京禾 商品規格確認書",
+    "sections": [
+      "產品基本資料",
+      "成分與過敏原",
+      "營養標示",
+      "基改／清真／葷素",
+      "附件"
+    ],
+    "rules": {
+      "spec_sheet_years": 3,
+      "product_tests": [
+        "微生物"
+      ],
+      "material_tests": {}
+    },
+    "note": "外銷伴手禮，需清真宣稱資訊"
+  }
+]
