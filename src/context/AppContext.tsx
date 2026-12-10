@@ -7,7 +7,7 @@ import { loadOrderData } from '../order/types';
 import { buildOrderModel, type OrderModel } from '../order/engine';
 
 export type PageId = 'overview' | 'customers' | 'products' | 'materials' | 'analysis' | 'scenarios' | 'capacity';
-export type QaPageId = 'qa-overview' | 'qa-materials' | 'qa-material' | 'qa-suppliers' | 'qa-customers' | 'qa-import' | 'qa-assistant';
+export type QaPageId = 'qa-overview' | 'qa-materials' | 'qa-material' | 'qa-suppliers' | 'qa-customers' | 'qa-reg' | 'qa-import' | 'qa-assistant';
 
 // 兩個工作區：品保資料（目前優先，登入後預設）與經營決策
 export type Workspace = 'qa' | 'biz';
@@ -17,6 +17,7 @@ export const QA_PAGES: { id: QaPageId; name: string; desc: string; hidden?: bool
   { id: 'qa-material', name: '原料詳情', desc: '', hidden: true },
   { id: 'qa-suppliers', name: '供應商主檔', desc: '登錄字號、證照、供應原料' },
   { id: 'qa-customers', name: '客戶主檔', desc: '品規書要求、送件紀錄' },
+  { id: 'qa-reg', name: '法規資料來源', desc: '下載設定、定期查看' },
   { id: 'qa-import', name: '移轉紀錄', desc: '從 NAS／總表移轉的紀錄', hidden: true },
   { id: 'qa-assistant', name: '品保助理', desc: '對話更新資料、製作品規書' },
 ];

@@ -3,6 +3,7 @@ import { useApp } from '../../context/AppContext';
 import { Card, DataTable, InlineBar } from '../../components/ui';
 import { useQa } from '../QaContext';
 import PendingDocs from '../PendingDocs';
+import { isOverdue, useReg } from '../regStore';
 import { certsOf, daysBetween, dueOf, fmtDate, SPEC_YEARS, type Due } from '../engine';
 import { DueTag, MatLink, PageTitle } from '../ui';
 
@@ -15,6 +16,7 @@ const KINDS = [
 export default function QaOverview() {
   const { navigate } = useApp();
   const { data, materials, asOf, status, issues, log, proposals } = useQa();
+  const late = useReg().sources.filter((x) => isOverdue(x, asOf));
   const [kind, setKind] = useState<(typeof KINDS)[number]['id']>('all');
   const active = useMemo(() => materials.filter((m) => m.status === '執行'), [materials]);
 
@@ -123,6 +125,7 @@ export default function QaOverview() {
       </div>
 
       <PendingDocs />
+      {late.length > 0 && <p className="reg-late span-12" role="status">法規資料有 {late.length} 個來源逾期未檢查：{late.map((x) => x.name).join('、')}。<button className="link" onClick={() => navigate('#/qa/reg')}>去處理 →</button></p>}
 
       <Card className="span-12" title="最近變更" subtitle={awaiting.length ? `有 ${awaiting.length} 個變更等待品保主管簽核（到品保助理處理）` : '所有變更都會留下紀錄：誰、何時、改了什麼、依據為何'}>
         <DataTable rows={[...log].reverse().slice(0, 8)} rowKey={(r) => r.at + r.target}

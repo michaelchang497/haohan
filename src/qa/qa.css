@@ -224,3 +224,7 @@
 .btn-file { cursor: pointer; font-size: 13px; padding: 6px 12px; border: 1px solid var(--border); border-radius: 8px; }
 .btn-file input { position: absolute; width: 1px; height: 1px; opacity: 0; }
 .mf-foot .party-impact { margin: 0; flex: 1 1 100%; }
+/* 法規資料來源 */
+.reg-url { font-size: 11px; color: var(--ink-2); word-break: break-all; }
+.reg-miss, .reg-soon { font-size: 13px; margin: 10px 0 0; line-height: 1.7; }
+.reg-late { margin: 0; padding: 10px 14px; border-radius: 8px; background: #fbe9e9; font-size: 13px; }

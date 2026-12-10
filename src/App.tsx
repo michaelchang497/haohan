@@ -7,6 +7,7 @@ import QaMaterials from './qa/pages/QaMaterials';
 import QaMaterial from './qa/pages/QaMaterial';
 import QaSuppliers from './qa/pages/QaSuppliers';
 import QaCustomers from './qa/pages/QaCustomers';
+import QaRegulation from './qa/pages/QaRegulation';
 import QaImport from './qa/pages/QaImport';
 import QaAssistant from './qa/pages/QaAssistant';
 import { PERIOD_OPTIONS } from './lib/period';
@@ -185,6 +186,7 @@ function Page() {
       case 'qa-material': return <QaMaterial />;
       case 'qa-suppliers': return <QaSuppliers />;
       case 'qa-customers': return <QaCustomers />;
+      case 'qa-reg': return <QaRegulation />;
       case 'qa-import': return <QaImport />;
       case 'qa-assistant': return <QaAssistant />;
       case 'customers': return <Customers />;
